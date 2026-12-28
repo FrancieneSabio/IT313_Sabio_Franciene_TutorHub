@@ -1,0 +1,12 @@
+import { useQuery } from '@tanstack/react-query';
+import { fetchSessions } from '@/services/sessionsApi';
+
+export const SESSIONS_QUERY_KEY = ['sessions'] as const;
+
+export function useSessions() {
+  return useQuery({
+    queryKey: SESSIONS_QUERY_KEY,
+    queryFn: fetchSessions,
+    staleTime: 1000 * 60 * 5,
+  });
+}
