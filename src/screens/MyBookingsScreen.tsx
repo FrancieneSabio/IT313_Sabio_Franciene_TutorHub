@@ -58,7 +58,7 @@ export function MyBookingsScreen({ navigation }: Props) {
         ListFooterComponent={
           bookedItems.length > 0 ? (
             <Text style={styles.rlsNote}>Only your own bookings appear here (RLS).</Text>
-          ) : null
+          ) : undefined
         }
       />
     </View>
